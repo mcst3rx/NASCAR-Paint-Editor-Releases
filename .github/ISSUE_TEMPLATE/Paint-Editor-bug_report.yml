@@ -1,0 +1,83 @@
+name: Bug report
+description: Report something that does not work in the MCST3RX Paint Editor.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+        Do not attach game files or other people's paint schemes.
+  - type: input
+    id: version
+    attributes:
+      label: Paint Editor version
+      description: The number in the name of the zip you downloaded.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - NASCAR 26
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: What were you using?
+      options:
+        - Paint preview or Export Texture
+        - Import Texture or Reset Texture
+        - Drivers list (load / refresh)
+        - Driver transfer, rename or participation
+        - Career car or Career stats
+        - Cockpit FOV
+        - Game folder or Launch game
+        - The window itself
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: driver
+    attributes:
+      label: Driver and series
+      description: If the problem is with one driver or paint scheme. Leave empty otherwise.
+      placeholder: "Kyle Larson, Cup"
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The exact steps, one per line, so the problem can be repeated.
+      placeholder: |
+        1. Opened the Drivers tab and loaded Cup
+        2. Selected Kyle Larson
+        3. Pressed View paint preview
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Message the editor showed
+      description: Copy the exact text of any error or status message. Leave empty if there was none.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Optional. Drag images into this box.
+    validations:
+      required: false

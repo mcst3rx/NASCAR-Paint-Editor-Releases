@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and help on Discord
+    url: https://discord.gg/TyVaFfSsnT
+    about: Not sure it is a bug, or need help using the tool? Ask on the MCST3RX Discord server.
+  - name: Support the project on Ko-fi
+    url: https://ko-fi.com/mcst3rx
+    about: Donations are optional and do not unlock features.
