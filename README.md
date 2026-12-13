@@ -1,4 +1,4 @@
-# MCST3RX Paint Editor
+# NASCAR Paint Editor
 
 A Windows tool for NASCAR 26 that lets you preview, export and replace car paint
 textures, edit the driver roster, and set your cockpit field of view.
